@@ -1,0 +1,310 @@
+/* -------- Reset -------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* -------- Body -------- */
+body {
+  background: linear-gradient(to bottom right, #a1c4fd, #c2e9fb);
+  min-height: 100vh;
+  padding: 40px 20px;
+  color: #222;
+}
+
+/* -------- Container -------- */
+.container {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 30px 40px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+/* -------- Titles -------- */
+h1, h2, h3 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1a202c;
+  font-weight: 700;
+}
+
+/* -------- Form Style -------- */
+form {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+  margin: 0 auto 40px auto;
+  text-align: left;
+}
+
+form h2 {
+  color: #1a202c;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #333;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="password"],
+form select {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 20px;
+  border: 1.5px solid #7cb9e8;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+form input[type="text"]:focus,
+form input[type="email"]:focus,
+form input[type="password"]:focus,
+form select:focus {
+  border-color: #2a78c4;
+  outline: none;
+}
+
+form button,
+form input[type="submit"] {
+  background-color: #2a78c4;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  border: none;
+  padding: 14px 0;
+  width: 100%;
+  border-radius: 12px;
+  font-size: 18px;
+}
+
+form button:hover,
+form input[type="submit"]:hover {
+  background-color: #1a4a7a;
+}
+
+/* -------- Links -------- */
+a {
+  color: #2a78c4;
+  text-decoration: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+a:hover {
+  color: #1a4a7a;
+  text-decoration: underline;
+}
+
+/* -------- Product Grid -------- */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto 50px auto;
+}
+
+/* -------- Product Card -------- */
+.product-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 16px;
+  cursor: pointer;
+}
+
+.product-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(42, 120, 196, 0.3);
+}
+
+/* -------- Product Image -------- */
+.product-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: contain;
+  display: block;
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(42, 120, 196, 0.3);
+  background-color: #f0f8ff;
+  padding: 10px;
+}
+
+/* -------- Product Title -------- */
+.product-card h4 {
+  margin: 14px 0 6px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a202c;
+  text-align: center;
+}
+
+/* -------- Product Price -------- */
+.product-card p {
+  font-size: 18px;
+  color: #3b5998;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* -------- Payment Page -------- */
+.payment-box {
+  background-color: #ffffff;
+  color: #1a202c;
+  padding: 30px;
+  border-radius: 16px;
+  max-width: 500px;
+  margin: 40px auto;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.payment-box h2 {
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.payment-box select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 10px;
+  border: 1.5px solid #7cb9e8;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+.payment-box select:focus {
+  border-color: #2a78c4;
+  outline: none;
+}
+
+/* -------- Order Confirmation -------- */
+.order-confirmation {
+  background-color: #ffffff;
+  color: #1a202c;
+  padding: 30px;
+  border-radius: 16px;
+  max-width: 500px;
+  margin: 40px auto;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.order-confirmation img {
+  max-width: 100%;
+  max-height: 300px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(42, 120, 196, 0.3);
+  margin-bottom: 20px;
+  background-color: #f0f8ff;
+  padding: 10px;
+  display: inline-block;
+}
+
+/* -------- Admin Panel -------- */
+.admin-panel {
+  background-color: #ffffff;
+  padding: 30px 40px;
+  border-radius: 16px;
+  color: #1a202c;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  max-width: 1000px;
+  margin: 50px auto;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* -------- Admin Dashboard داخل الـ container -------- */
+.container h2 {
+  font-size: 2.8rem;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+.container ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 40px;
+}
+
+.container ul li {
+  margin: 15px 0;
+}
+
+.container ul li a {
+  font-size: 1.6rem;
+  color: #2a78c4;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 12px 25px;
+  border: 2px solid #2a78c4;
+  border-radius: 12px;
+  display: inline-block;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.container ul li a:hover {
+  background-color: #2a78c4;
+  color: #fff;
+}
+
+.container p a {
+  font-size: 1.4rem;
+  color: #d9534f;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.container p a:hover {
+  color: #b52b27;
+}
+
+/* -------- Responsive -------- */
+@media (max-width: 600px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  form, .payment-box, .order-confirmation, .admin-panel, .container {
+    max-width: 90%;
+    padding: 20px;
+    margin: 20px auto;
+  }
+  
+  .container h2 {
+    font-size: 2rem;
+  }
+
+  .container ul li a {
+    font-size: 1.3rem;
+    padding: 10px 15px;
+  }
+
+  .container p a {
+    font-size: 1.2rem;
+  }
+}
